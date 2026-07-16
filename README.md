@@ -1,2 +1,2 @@
-# Data-Analysis-
+# Sales-Data-Analysis-
 project related to data analysis 
